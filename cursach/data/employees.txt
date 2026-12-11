@@ -1,0 +1,2 @@
+ADMIN|1|Администратор|+375 29 000-00-00|admin|bf6b5bdb74c79ece9fc0ad0ac9fb0359f9555d4f35a83b2e6ec69ae99e09603d
+MANAGER|2|Петров Пётр Петрович|+375 33 555-44-33|manager|86829726faca89db8d78e8b072ca7da43b1c301c49bb3ceb10460a52a80fb868
